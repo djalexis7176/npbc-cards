@@ -1,8 +1,54 @@
-# NPBC Study Cards: ver.9
+# NPBC Study Cards: ver.12
 
-**🌿 Hops tab + clearer location banners** (Dec 5, 2026)
+**All-blue home page with round app icons** (Dec 5, 2026)
 
-## What's new in ver.9
+## What's new in ver.12
+
+- **New home page, all blue:**
+  - a centered 🍺 mug, the title "NPBC Study Cards", and the line "Study cards to learn the NPBC menu, drinks and beer descriptions."
+- **Yellow 📍 location button**, the same size and shape as Study + Test:
+  - It reads **NPBC** until a location is picked, with a small light **"Choose a location first"** above it.
+  - Tap it to choose **Crown Point**, **North Park**, **Bankers Hill** (coming soon) or **All locations**. The sheet closes on its own and NPBC changes to the location you chose; the small line changes to "Location – tap to change".
+  - The choice is saved and stays until you change it, even after closing and reopening the app.
+- **Round app-style icons** for 🍺 Drinks, 🍕 Food and hop Hops, then a yellow 🎓 **Study + Test** button and outlined ☰ ⚙︎ 💾 tool buttons.
+- Before a location is chosen, the icons are dimmed. Tapping any of them opens the location picker first.
+- Everything after the home page (cards, locked banner, 🏠 Home button, study and quiz) works as before.
+
+## Files to upload to GitHub
+
+Replace these in the repo: `index.html`, `manifest.webmanifest`, `icon-192.png`, `icon-512.png`, `README.md`.
+
+## What's new in ver.11
+
+- **Simpler home page** (style A only; styles B and C removed):
+  - one big **📍 location button**, e.g. "📍 Crown Point ▾". Tap it to pick Crown Point, North Park or All.
+  - **Info cards:** three icon tiles – 🍺 **Drinks**, 🍕 **Food**, and a hop-cone **Hops**
+  - a 🎓 **Study + Test** button
+  - three unlabeled tool icons: ☰ list, ⚙︎ filter & sort, 💾 notes & backup. Each opens that tool.
+- **Food now includes the add-ons:** toppings, sauces, cheeses, dips and wing sauces come after the menu dishes. The separate Add-ons tab is gone. To see only add-ons, use ⚙︎ Filter → Food categories.
+- The 🏠 Home button, the locked banner and all the cards work as before.
+
+## ver.10: Home page + style tags
+
+- **Home page:** the app now opens on a home screen.
+  1. Pick your taproom (Crown Point, North Park, All; Bankers Hill coming soon). The drink and dish counts are shown for each.
+  2. Pick what to do: 🍺 Beer & drinks, 🍕 Food menu, 🧩 Add-ons, 🌿 Hops (info cards), or 🎓 Study & Test (flashcards + quiz).
+  3. A guide to the tools at the top of every screen: ☰ list, ⚙︎ filter & sort, 💾 notes & backup, 🔍 search, 📍 location, 🏠 home.
+- **Three home styles to try:** switch at the bottom of the home page. Your choice is remembered.
+  - **A · Tiles:** blue header with colored tiles.
+  - **B · Steps:** numbered steps 1-2-3 with list rows.
+  - **C · Letter board:** looks like the Crown Point specials boards.
+- **🏠 Home button** at the left of the top banner takes you back to the home page any time. Once you start, the app looks the same as before, with the locked banner at the top.
+- **Style at a glance:** a short style tag follows a drink's name wherever an answer, list or pairing shows it. Examples:
+  - Birdie To Bogey (WC pils)
+  - TDH Geometric Galaxy (TDH hazy DIPA)
+  - NP Dunkel (Munich dark lager)
+  - Dublin Phenix (Irish nitro stout)
+  - Kinda Dry (semi-dry cider)
+- **Where the tags show:** flashcard answers, quiz answers & the missed-question review, hop cards' beer lists, and food cards' drink pairings. Tags stay hidden on questions and on options before you answer, so they don't give the answer away.
+- Drink pairings on food cards and food pairings on beer cards are now tappable 📖 links.
+
+## ver.9: Hops tab + clearer location banners
 
 **🌿 Hops tab** (new button in the mode row, after Add-ons). There's one card for each of the 23 hops NPBC uses. Each card shows:
 - **Where it's from:** region and breeder.
@@ -132,12 +178,18 @@ Non-alcoholic: Sunsip NA Blonde (Pure Project), Whalebird Kombucha, Fountain Dri
 
 1. Unzip the folder.
 2. In the study-cards repo: **Add file → Upload files**. Add every file from inside the folder (not the folder itself) and commit.
-3. Wait 1–2 minutes for Pages to rebuild, then refresh. If the header still shows an older version, close the tab or the home-screen app completely and reopen it (phones cache web apps). The header shows **ver.9** next to "NPBC Cards".
+3. Wait 1–2 minutes for Pages to rebuild, then refresh. If the header still shows an older version, close the tab or the home-screen app completely and reopen it (phones cache web apps). The header shows **ver.11** next to "NPBC Cards".
 
 ## Version history
 
-### ver.9: Hops tab + location banners (Dec 5, 2026) ← current
+### ver.11: Cleaner home page (Dec 5, 2026) ← current
 See above.
+
+### ver.10: Home page + style tags (Dec 5, 2026)
+- Home page (3 trial styles); 🏠 button; short style tags after drink names; tappable pairings.
+
+### ver.9: Hops tab + location banners (Dec 5, 2026)
+- 🌿 Hops tab with location filter; hops tappable everywhere; Study & Test location banner; Hops study subject.
 
 ### ver.8: Checked against NPBC website + happy hour menu (Dec 5, 2026)
 - Keen On Peacharine hops fixed; guest details corrected; happy-hour TMNT menu; Spaghetti Supper; Trivia Tuesdays.
