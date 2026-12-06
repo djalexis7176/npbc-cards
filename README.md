@@ -1,8 +1,23 @@
-# NPBC Study Cards: ver.6
+# NPBC Study Cards: ver.7
 
-**🎓 Study & Test mode** (Dec 5, 2026)
+**Tap a name to read its full card** (Dec 5, 2026)
 
-## What's new in ver.6
+## What's new in ver.7
+
+- **Study & Test flashcards:** after you tap **Show answer**, every drink name in the question, the answer and the hint is underlined with a 📖. Tap it to open that drink's **full info card**:
+  - style, ABV, IBU and color
+  - Crown Point pour, pitcher and to-go prices
+  - history and ingredients
+  - every hop and what it tastes like, and the hop technique
+  - brewery tasting notes and reviews
+  - glassware
+  - food pairings
+  - your own notes and scores
+- Tap **‹ Back to study** to go back to the same flashcard. Your place and progress are kept.
+- Dish and add-on names link the same way (for example Bianco → its card, Béchamel → the add-on card).
+- **Quiz:** after you answer, the options, the 💡 hint and the "what you missed" review link to the full cards too.
+
+## ver.6: Study & Test mode
 
 Tap the yellow **🎓 Study & Test** button at the start of the mode row. It studies the location you picked with 📍 (Crown Point, North Park or All).
 
@@ -55,12 +70,15 @@ Non-alcoholic: Sunsip NA Blonde (Pure Project), Whalebird Kombucha, Fountain Dri
 
 1. Unzip the folder.
 2. In the study-cards repo: **Add file → Upload files**. Add every file from inside the folder (not the folder itself) and commit.
-3. Wait 1–2 minutes for Pages to rebuild, then refresh. If the header still shows an older version, close the tab or the home-screen app completely and reopen it (phones cache web apps). The header shows **ver.6** next to "NPBC Cards".
+3. Wait 1–2 minutes for Pages to rebuild, then refresh. If the header still shows an older version, close the tab or the home-screen app completely and reopen it (phones cache web apps). The header shows **ver.7** next to "NPBC Cards".
 
 ## Version history
 
-### ver.6: Study & Test mode (Dec 5, 2026) ← current
+### ver.7: Tap a name to read its full card (Dec 5, 2026) ← current
 See above.
+
+### ver.6: Study & Test mode (Dec 5, 2026)
+- Flashcards with hints, "name all / which" cards, random quizzes; beer and food sections; 5/10/20/30/Random/All.
 
 ### ver.5: NA drinks, beer to go, pitchers, weekly specials (Dec 5, 2026)
 - 3 non-alcoholic drink cards; pour/pitcher/to-go line on Crown Point beer cards; Brussels Sprout Pizza and Spaghetti Sunday cards.
