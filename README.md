@@ -1,8 +1,37 @@
-# NPBC Study Cards: ver.8
+# NPBC Study Cards: ver.9
 
-**Crown Point checked against NPBC's website + happy hour menu** (Dec 5, 2026)
+**🌿 Hops tab + clearer location banners** (Dec 5, 2026)
 
-## What's new in ver.8
+## What's new in ver.9
+
+**🌿 Hops tab** (new button in the mode row, after Add-ons). There's one card for each of the 23 hops NPBC uses. Each card shows:
+- **Where it's from:** region and breeder.
+- **Why the name:** including why some are still numbers. HBC, HORT, HPA and X codes are breeding-trial numbers: HBC 394 became Citra, HBC 369 Mosaic, HBC 586 Krush. HBC 1134 and NZ-109 haven't been given a trade name yet.
+- **Flavors & aromas**, alpha acid, and type (bittering, aroma or dual).
+- **Forms NPBC uses:** T-90, Cryo, Cryo Fresh, DynaBoost, HyperBoost, Freestyle… Tap "Forms & codes" for what each means.
+- **What it does at each brewing stage:** boil (bittering), whirlpool (flavor), dry hop (aroma) and biotransformation.
+- **The NPBC beers it's in,** each with location pins. Tap a beer to open its full card.
+
+**Location filter** at the top of the Hops tab: All locations, Crown Point, North Park, or a combination. Hops and beer lists follow your choice.
+
+**Hop names are tappable everywhere:**
+- Study & Test flashcards and quiz answers
+- The "Hops" section of every beer card
+- From hop → beer → hop, **‹ Back** steps back through what you opened.
+
+**Study & Test**
+- A big yellow **"You're studying: Crown Point"** banner with a large 📍. Tap **Change** to switch location.
+- Flashcards and quiz show a small **📍 Crown Point · 🍺 Beer & drinks** tag at the top.
+- New **🌿 Hops** subject:
+  - flashcards: hop → origin, flavors, NPBC beers
+  - "Name the New Zealand hops"
+  - "Which hops are in Hop-Fu!?"
+  - breeding-code cards (HBC 394 = Citra)
+  - a hop quiz
+
+**Main screen:** a bigger 📍 pin on the location button.
+
+## ver.8: Crown Point checked against NPBC's website
 
 Every Crown Point card was checked against NPBC's website: the Crown Point tap list (updated Dec 4) and the Pizza Shop menu PDFs (Sept 2026 prints: full menu, lunch, happy hour, weekly specials). It was also checked against your in-store photos (Dec 5). The photos count as the authority, but boards change, so the board in the room wins.
 
@@ -103,12 +132,15 @@ Non-alcoholic: Sunsip NA Blonde (Pure Project), Whalebird Kombucha, Fountain Dri
 
 1. Unzip the folder.
 2. In the study-cards repo: **Add file → Upload files**. Add every file from inside the folder (not the folder itself) and commit.
-3. Wait 1–2 minutes for Pages to rebuild, then refresh. If the header still shows an older version, close the tab or the home-screen app completely and reopen it (phones cache web apps). The header shows **ver.8** next to "NPBC Cards".
+3. Wait 1–2 minutes for Pages to rebuild, then refresh. If the header still shows an older version, close the tab or the home-screen app completely and reopen it (phones cache web apps). The header shows **ver.9** next to "NPBC Cards".
 
 ## Version history
 
-### ver.8: Checked against NPBC website + happy hour menu (Dec 5, 2026) ← current
+### ver.9: Hops tab + location banners (Dec 5, 2026) ← current
 See above.
+
+### ver.8: Checked against NPBC website + happy hour menu (Dec 5, 2026)
+- Keen On Peacharine hops fixed; guest details corrected; happy-hour TMNT menu; Spaghetti Supper; Trivia Tuesdays.
 
 ### ver.7: Tap a name to read its full card (Dec 5, 2026)
 - Drink and dish names in study answers open the full info card.
