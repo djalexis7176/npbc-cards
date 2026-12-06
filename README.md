@@ -1,20 +1,33 @@
-# NPBC Study Cards: ver.5
+# NPBC Study Cards: ver.6
 
-**Crown Point letter boards: NA drinks, beer to go, pitchers, weekly specials** (Dec 5, 2026)
+**🎓 Study & Test mode** (Dec 5, 2026)
 
-## What's new in ver.5
+## What's new in ver.6
 
-- **3 new non-alcoholic drink cards** (Beer mode, "Non-alcoholic" family):
-  - Pure Project Sunsip NA Blonde, $8 (<0.5%, Hallertau; bread, jasmine, lemon peel)
-  - Whalebird Kombucha, $4
-  - Fountain drink, $3.50
-- **New "Crown Point – pour, pitcher, to go" line** at the top of each Crown Point beer card. For example, Hop-Fu!: 16 oz $9 · Pitcher $25 (single IPA) · Beer to go $20 · Happy hour $2 off full pours.
-  - Pitchers: lagers $23 (NP Dunkel, Birdie To Bogey) and single IPAs $25 (Hop-Fu!; Dark Side of the Fu! is probably $25 too, so confirm).
-  - Beer to go: Birdie To Bogey $17 · Interpretive Dance $24 · Dark Side of the Fu! $22 · Fu! Express $22 · Hop-Fu! $20.
-- **Weekly specials cards:** Brussels Sprout Pizza ($20) and Spaghetti Sunday!. The board doesn't list what's in them, so ask staff and save the answers in the card's notes.
-- The 📍 Crown Point sheet now lists the NA drinks, beer to go and weekly specials.
-- Crown Point totals: **28 drinks** (12 house, 7 guest, 6 canned wine & cocktail, 3 non-alcoholic), **43 food cards**, **51 add-ons**.
-- Everything from ver.4 stays: old filters are cleared on update, and the yellow bar shows when cards are hidden.
+Tap the yellow **🎓 Study & Test** button at the start of the mode row. It studies the location you picked with 📍 (Crown Point, North Park or All).
+
+1. **Pick a subject:** 🍺 Beer & drinks, or 🍕 Food & menu.
+2. **Pick sections:** All, or one or more.
+   - Beer: Hop-Fu! family · Art Is Hard family · House beers · West Coast & American IPAs · Hazy IPAs · Hoppy: IPAs & pale ales · Double IPAs (8%+) · Pilsners & lagers · German styles · Dark beers · Dark Bar stouts · Sours & fruit · Sessionable (under 6%) · Collaborations · Guest taps · Not beer.
+   - Food: Shareables/appetizers · Salads · Pizzas · Sandwiches & burgers · Lunch menu · Kids & desserts · Weekly specials · Add-ons & toppings · Veg, vegan & spicy · Menu facts.
+3. **Pick how many:** 5, 10, 20, 30, Random, or All.
+4. **📇 Flashcards or 📝 Quiz.**
+
+**Flashcards** are kept simple.
+- Beer: name → style, ABV, hops, flavors.
+- Food: dish → category, price, what's in it, vegan/veg/spicy.
+- Every card has a **💡 Hint** with a memory trick. For example: Fu! Express is a play on "Pineapple Express" (the cannabis strain and stoner movie) → dank weed + pineapple. Hop-Fu!'s hops are "3 C's + SAM".
+- Tap **Again** to see a card later, or **Got it** to move on. The end screen shows how many you knew on the first try.
+- With "name all… / which…" cards turned on, you also get:
+  - **Beer:** every beer with a hop ("Name all the beers with Simcoe hops"), every beer in a family, 24 clue cards ("Which beer smells like marijuana?"), strongest vs lightest.
+  - **Food:** how many items are in each part of the menu and their names, the vegan / vegetarian / spicy lists, topping, cheese, sauce and dip choices, and guest questions like lunch hours, happy hour, slices per pie, kids' pies, pitchers, free dips and beer to go.
+
+**Quiz** is multiple choice, with **new random questions every time**, sized by your count.
+- Beer questions: ABV, style, which hop is / isn't in a beer, which beer has a hop, which beer tastes like…, family and clue questions.
+- Food questions: prices, "which dish is this?" from its ingredients, which part of the menu, vegan/veg/spicy, how many items, menu facts.
+- After each answer it shows the right one and the hint. At the end you get a score and a review of what you missed. Scores are saved on this device.
+
+Everything from ver.5 stays the same: all Crown Point and North Park cards, notes, scores, add-ons and the location sheet.
 
 ### Crown Point drinks checklist (Beer mode should show all 28)
 House: Hop-Fu!, Origins of Fu!, Fu! Express, Freshie Fresh, Interpretive Dance, TDH Geometric Galaxy, TDH Aroma Constrictor, **Keen On Peacharine**, Birdie To Bogey, NP Dunkel, Dublin Phenix, Dark Side of the Fu!
@@ -42,12 +55,15 @@ Non-alcoholic: Sunsip NA Blonde (Pure Project), Whalebird Kombucha, Fountain Dri
 
 1. Unzip the folder.
 2. In the study-cards repo: **Add file → Upload files**. Add every file from inside the folder (not the folder itself) and commit.
-3. Wait 1–2 minutes for Pages to rebuild, then refresh. If the header still shows an older version, close the tab or the home-screen app completely and reopen it (phones cache web apps). The header shows **ver.5** next to "NPBC Cards".
+3. Wait 1–2 minutes for Pages to rebuild, then refresh. If the header still shows an older version, close the tab or the home-screen app completely and reopen it (phones cache web apps). The header shows **ver.6** next to "NPBC Cards".
 
 ## Version history
 
-### ver.5: NA drinks, beer to go, pitchers, weekly specials (Dec 5, 2026) ← current
+### ver.6: Study & Test mode (Dec 5, 2026) ← current
 See above.
+
+### ver.5: NA drinks, beer to go, pitchers, weekly specials (Dec 5, 2026)
+- 3 non-alcoholic drink cards; pour/pitcher/to-go line on Crown Point beer cards; Brussels Sprout Pizza and Spaghetti Sunday cards.
 
 ### ver.4: Fix hidden cards (Dec 5, 2026)
 - Old searches and filters are cleared on update; a yellow bar shows when cards are hidden, with Show all.
