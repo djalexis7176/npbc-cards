@@ -1,8 +1,43 @@
-# NPBC Study Cards: ver.7
+# NPBC Study Cards: ver.8
 
-**Tap a name to read its full card** (Dec 5, 2026)
+**Crown Point checked against NPBC's website + happy hour menu** (Dec 5, 2026)
 
-## What's new in ver.7
+## What's new in ver.8
+
+Every Crown Point card was checked against NPBC's website: the Crown Point tap list (updated Dec 4) and the Pizza Shop menu PDFs (Sept 2026 prints: full menu, lunch, happy hour, weekly specials). It was also checked against your in-store photos (Dec 5). The photos count as the authority, but boards change, so the board in the room wins.
+
+**Fixes**
+- **Keen On Peacharine:** NPBC does list the hops: Citra, Citra Cryo, Citra DynaBoost, Freestyle Rakau, Freestyle Nelson Sauvin, Freestyle Peacharine. Tasting notes are now NPBC's: peach rings, sticky ripe stone fruit, white gummy bears.
+- **All house beers:** the wording now makes clear that NPBC publishes the hops. Only malt and yeast aren't published, so those are marked "typical for the style."
+- **Beachwood Hef:**
+  - The brewery is in Huntington Beach (not Long Beach).
+  - It was formerly sold as "Hef Leppard".
+  - Hops: Hallertauer Mittelfrüh. Malt: German pilsner & wheat.
+- **Fresh Hop Irma:** 5.6% on the website; the board says 5.7.
+- **Pêche:** 5.8% on the website; the board rounds it to 6.
+- **Pierre's Paloma:** pink grapefruit juice & zest + cane sugar, served with a little ice and a grapefruit wheel.
+- **Blood Orange P.O.G.:** real passion fruit & guava + blood orange.
+- **Kinda Dry:** from Clackamas, OR; multiple golds; Portland Cider's best-selling cider.
+- **Danish Red Lager:** European lager + sweet caramel malts, ruby hue.
+- **Shared Detour** is back on the Crown Point list because it's on the website tap list. It's flagged: it was **not** on the in-store board Dec 5, so it was probably kicked.
+- **Lunch hours** are now 11:30am–4pm.
+
+**New cards**
+- **Happy hour menu** (Mon–Thu 4–6pm; the names are a Teenage Mutant Ninja Turtles theme):
+  - Katana Blades $5
+  - Rocksteady Pizza Fries $9
+  - Bebop's Hot Pocket $9
+  - Party Wagon $14
+  - 'Motor City' Mini Detroit pizza: $8 cheese / $9 pepperoni (burrata + hot honey +$1)
+- **Spaghetti Supper:** Sundays 5–8:45pm. Spaghetti & Mimi's Meatballs + green salad, $16.
+- **Trivia Tuesdays:** 7–9pm, Sunset Trivia, free, prizes for the top 3 teams.
+
+**Also**
+- The 📍 Crown Point sheet has the full happy hour menu, Spaghetti Supper, trivia and the Instagram handle.
+- **Study & Test:** new "Happy hour menu" section, TMNT memory hints, and new menu-fact and clue questions (peach rings → Keen On Peacharine, "Hef Leppard" → Beachwood Hef).
+- Crown Point now has **29 drinks** and **49 food cards** (plus 51 add-ons).
+
+## ver.7: Tap a name to read its full card
 
 - **Study & Test flashcards:** after you tap **Show answer**, every drink name in the question, the answer and the hint is underlined with a 📖. Tap it to open that drink's **full info card**:
   - style, ABV, IBU and color
@@ -44,18 +79,16 @@ Tap the yellow **🎓 Study & Test** button at the start of the mode row. It stu
 
 Everything from ver.5 stays the same: all Crown Point and North Park cards, notes, scores, add-ons and the location sheet.
 
-### Crown Point drinks checklist (Beer mode should show all 28)
-House: Hop-Fu!, Origins of Fu!, Fu! Express, Freshie Fresh, Interpretive Dance, TDH Geometric Galaxy, TDH Aroma Constrictor, **Keen On Peacharine**, Birdie To Bogey, NP Dunkel, Dublin Phenix, Dark Side of the Fu!
+### Crown Point drinks checklist (Beer mode should show all 29)
+House: Hop-Fu!, Origins of Fu!, Fu! Express, Freshie Fresh, Interpretive Dance, TDH Geometric Galaxy, TDH Aroma Constrictor, **Keen On Peacharine**, Birdie To Bogey, NP Dunkel, Dublin Phenix, Dark Side of the Fu!, Shared Detour (flagged – not on the Dec 5 board)
 Guest: Danish Red Lager, Pierre's Paloma, Beachwood Hef, Blood Orange P.O.G., Fresh Hop Irma, Pêche, Kinda Dry
 Canned: Sauv Blanc (Dancing Crow), Bubbly Rosé, Bubbly Red, Brut Bubbles (SER), Cabernet (J. Dusi), Tropical Tangerine Margarita (Seaborn)
 Non-alcoholic: Sunsip NA Blonde (Pure Project), Whalebird Kombucha, Fountain Drink
 
 ## Still to fill in from the store
 
-- Brussels Sprout Pizza toppings; Spaghetti Sunday details.
-- Happy-hour Detroit-style pizza and shareable items and prices.
+- Brussels Sprout Pizza toppings.
 - What Oaksteak BBQ and "pink sauce" are exactly.
-- Keen On Peacharine's hop list.
 
 ## Files in this folder
 
@@ -70,12 +103,15 @@ Non-alcoholic: Sunsip NA Blonde (Pure Project), Whalebird Kombucha, Fountain Dri
 
 1. Unzip the folder.
 2. In the study-cards repo: **Add file → Upload files**. Add every file from inside the folder (not the folder itself) and commit.
-3. Wait 1–2 minutes for Pages to rebuild, then refresh. If the header still shows an older version, close the tab or the home-screen app completely and reopen it (phones cache web apps). The header shows **ver.7** next to "NPBC Cards".
+3. Wait 1–2 minutes for Pages to rebuild, then refresh. If the header still shows an older version, close the tab or the home-screen app completely and reopen it (phones cache web apps). The header shows **ver.8** next to "NPBC Cards".
 
 ## Version history
 
-### ver.7: Tap a name to read its full card (Dec 5, 2026) ← current
+### ver.8: Checked against NPBC website + happy hour menu (Dec 5, 2026) ← current
 See above.
+
+### ver.7: Tap a name to read its full card (Dec 5, 2026)
+- Drink and dish names in study answers open the full info card.
 
 ### ver.6: Study & Test mode (Dec 5, 2026)
 - Flashcards with hints, "name all / which" cards, random quizzes; beer and food sections; 5/10/20/30/Random/All.
