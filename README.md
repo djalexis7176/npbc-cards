@@ -1,39 +1,45 @@
-# NPBC Study Cards: ver.2
+# NPBC Study Cards: ver.3
 
-**Locations + Crown Point Pizza Shop** (Dec 5, 2026)
+**Crown Point live menus + Add-ons cards** (Dec 5, 2026)
 
-Flashcards for learning North Park Beer Co.'s beers and food menus, now by taproom.
+Flashcards for learning North Park Beer Co.'s beers and food menus, by taproom.
 
-## What's new in ver.2
+## What's new in ver.3
 
-- **Pick your taproom.** On first open, choose Crown Point Pizza Shop, North Park, or All locations. Bankers Hill is listed as "coming soon". Change it any time with the yellow 📍 button next to the search box.
-- **Crown Point beer cards (20).** The Pizza Shop tap list from Untappd on Dec 5, 2026:
-  - 12 house beers that are also poured at North Park share a card with North Park.
-  - New house beer: **Keen On Peacharine** (TDH Hazy DIPA).
-  - 7 guest drinks: Danish Red Lager, Pierre's Paloma, Beachwood Hef, Blood Orange P.O.G., Fresh Hop Irma (2026), Pêche and Kinda Dry.
-- **Crown Point food cards (29).** Shareables (BFFs, Mimi's Meatballs, tenders, wings), salads, all 13 pies including the rotating Pizza of the Week, sandwiches, smash burgers, kids' pies, desserts, and the Boylan soda fountain / NA drinks.
-- **Richer food cards:** diet tags, ingredients, **proper names & terms defined** (Grande, Ezzo, Romano, grana padano, fior di latte, burrata, Calabrian chili, capicola, béchamel…), options & add-ons, 12" and 18" prices, tasting profile, "Evaluate – what to check", and drink pairings.
-- **Location-aware pairings.** At Crown Point, a beer card shows Crown Point pizza pairings. At North Park it shows North Park menu pairings. With All locations it shows both.
-- **My evaluation.** Every card has five 1–5 scores, saved with your notes and stars:
-  - Beer: Appearance, Aroma, Flavor, Mouthfeel, Overall.
-  - Food: Look, Aroma, Taste, Texture, Value.
-  - The scores are in the JSON backup, the CSV (one column per score plus the average) and the TXT. There's also a new sort: "My evaluation average".
-- **Terms on North Park food too.** North Park cards now define their proper names as well: chashu, karaage, ponzu, cotija, Nueske's, Martin's, Kennebec, cochinita pibil…
-- **New search fields:** "Proper names & terms", "Food options & add-ons" and "Food tasting profile".
-- **Location info** in the 📍 sheet: address, hours, happy hour (Mon–Thu 4–6pm, $2 off house pours), and taps.
-- **What's new** list in the 💾 menu.
+- **Crown Point tap list now matches the board in the taproom** (your photos, Dec 5, 2026):
+  - 12 house beers.
+  - 7 guest drinks.
+  - **6 new canned wine & cocktail cards:** Dancing Crow Sauv Blanc, SER Bubbly Rosé, SER Bubbly Red, SER Brut Bubbles, J. Dusi Cabernet, and Seaborn Tropical Tangerine Margarita.
+  - Shared Detour is removed from Crown Point because it isn't pouring there.
+- **Pour size and price on every Crown Point drink card**, e.g. "$9 · CP 10 oz". A "P" marks pitcher beers. Pitchers are $23 for lagers and $25 for single IPAs.
+- **Crown Point food rebuilt from the in-store menu (41 cards):**
+  - shareables: The Point Fries, The Point Tendies, Deep Fried Mozz, Mimi's Meatballs, and the BFFs ("Beer Friends Forever!")
+  - salads, including the new Garden Party
+  - smashburgers and the Fried Chicken Sando
+  - all 12 thin-crust pies at the in-store prices (12" = 6 slices, 18" = 8 slices), plus the Meat Haters "make it vegan" swap
+  - kids' pies and desserts
+- **Lunch cards (daily until 4pm):**
+  - 6 oven-baked sandwiches: Chop Shop, Chicken Parm, Italian Sando, Meatball Sub, Chicken Caesar, Heather's Fave.
+  - 4 extra-large slices, with the beer-with-your-first-slice deal ($3.50 for 10 oz / $6.50 for 16 oz; house beer, non-TDH, under 7.5%).
+- **NEW Add-ons mode (51 simple cards).** Each topping, sauce, cheese, dip and wing/tender sauce gets its own card, showing what it is, its price, where it's used, and what to try it on, with a 5-point evaluation (Look, Flavor, Texture, Quality, Value) plus notes and stars. The groups are:
+  - pizza sauces
+  - veg toppings ($1.50/$3)
+  - proteins ($2.50/$5), including **house fennel sausage**, Ezzo pepperoni, anchovies, capicola, bacon, Calabrese salami and chicken
+  - special toppings ($3/$6)
+  - cheeses
+  - dips & extras (ranch, bleu cheese, hot honey…)
+  - wing & tender sauces
+- **New terms defined:** American Grana, provolone, Calabrese salami, pepperoncini, Memphis dry rub, Buffalo, Detroit-style pizza, EVOO, and the menu asterisk.
+- **More in the 📍 Crown Point info:** lunch hours, happy hour (Mon–Thu 4–6pm, $2 off house pours, new shareables + Detroit-style pizzas), Trivia Tuesdays at 7pm, pitchers, and the code of conduct.
+- **Shorter mode buttons** (Beer · Beer + Food · Food · Add-ons · Quiz) so they all fit on the phone.
 
-Notes from ver.1 carry over (same storage). A beer's notes are shared across locations, because Hop-Fu! is the same beer everywhere.
+Your notes from earlier versions carry over. Some Crown Point dishes were renamed or rebuilt (for example Chicken Tenders → The Point Tendies, Churro BFFs → Churro Buddies), so notes you wrote on those old ver.2 cards won't show on the new cards. They are still in your JSON backup.
 
-## Things to confirm in store (flagged on the cards)
+## Still to fill in from the store
 
-- Keen On Peacharine's hop list comes from a drinker's Untappd check-in, not from NPBC.
-- Wing and tender flavor choices aren't online.
-- The sandwich and smash-burger lists at Crown Point aren't online.
-- The Meat Haters cheese is listed as a "mozzarella blend". Check that it's vegan before telling a vegan guest the pie is fully vegan.
-- Gluten-free crust isn't listed online.
-- Spring in Santorini may be seasonal.
-- Food prices come from the Toast online menu and may change.
+- Happy-hour Detroit-style pizza and shareable items and prices.
+- What Oaksteak BBQ and "pink sauce" are exactly.
+- Keen On Peacharine's hop list.
 
 ## Files in this folder
 
@@ -48,12 +54,15 @@ Notes from ver.1 carry over (same storage). A beer's notes are shared across loc
 
 1. Unzip the folder.
 2. In the study-cards repo: **Add file → Upload files**. Add every file from inside the folder (not the folder itself) and commit.
-3. Wait 1–2 minutes for Pages to rebuild, then refresh. The header shows **ver.2** next to "NPBC Cards".
+3. Wait 1–2 minutes for Pages to rebuild, then refresh. The header shows **ver.3** next to "NPBC Cards".
 
 ## Version history
 
-### ver.2: Locations + Crown Point Pizza Shop (Dec 5, 2026) ← current
+### ver.3: Crown Point live menus + Add-ons cards (Dec 5, 2026) ← current
 See above.
+
+### ver.2: Locations + Crown Point Pizza Shop (Dec 5, 2026)
+- Location picker (Crown Point / North Park / All); Crown Point tap list & food from online sources; glossary of proper names; options, tasting & evaluate fields; 5-criteria evaluation scores.
 
 ### ver.1: First release (Dec 2026)
 - North Park tap list cards (48 beers & drinks) and North Park food menu (35).
