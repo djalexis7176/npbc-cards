@@ -1,6 +1,27 @@
-# NPBC Study Cards: ver.12
+# NPBC Study Cards: ver.13
 
-**All-blue home page with round app icons** (Dec 5, 2026)
+**Export beer cards** (Dec 11, 2026)
+
+## What's new in ver.13
+
+- **Export beer cards** is at the top of the 💾 menu, which you can open from the home page or the banner.
+- It makes **one long document of every beer card for the location you've chosen** (Crown Point, North Park or All locations), with:
+  - a cover and a contents list grouped by section (House – West Coast IPA, House – Hazy IPA, Guest tap…), with tappable links to each card
+  - on each card: style tag, ABV, IBU, color, and Crown Point pour and price
+  - a blue study box on each card with the hops, short flavors and 💡 memory hint
+  - ingredients, hops and what each tastes like, hop technique, tasting and reviewer notes, glassware, and food pairings for the location
+- **Choose what goes in:**
+  - house beers are always included
+  - guest taps (on by default), Dark Bar for North Park (on by default) and wine, canned cocktails and NA (off by default) are optional
+  - your own notes, stars and scores are optional (on by default)
+  - the menu shows how many cards will be exported (Crown Point: 20 with guest taps, 29 with everything)
+- **📄 Download document** saves a single HTML file, for example `npbc-beer-cards-crown-point-2026-12-11.html`. It opens in any browser on a phone or computer and works offline.
+- **🖨 Print / Save PDF** opens the document and the print dialog, so you can print it or save it as a PDF. On iPhone, use Print, then Save to Files. If pop-ups are blocked, the document downloads instead.
+- When printed, a card that won't fit at the bottom of a page starts on the next page. The longest cards can run onto a second page.
+
+## Files to upload to GitHub
+
+Replace these in the repo: `index.html`, `manifest.webmanifest`, `icon-192.png`, `icon-512.png`, `README.md`.
 
 ## What's new in ver.12
 
